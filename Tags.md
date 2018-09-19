@@ -1,1 +1,1 @@
-nothing yet
+*If production or rewrite version of bbtag is used, full credit will be given to its creator(s).*
