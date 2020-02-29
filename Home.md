@@ -1,6 +1,7 @@
 Welcome to the TagSpace wiki!
 
+> Work in progress
+
 - [Commands](commands)
-- [Communities](communities)
+- [~~Documentation~~](documenation)
 - [Ideas](ideas)
-- [Tags](tags)
