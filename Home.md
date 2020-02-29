@@ -5,3 +5,4 @@ Welcome to the TagSpace wiki!
 - [Commands](commands)
 - [~~Documentation~~](documenation)
 - [Ideas](ideas)
+- [Roadmap](roadmap)
