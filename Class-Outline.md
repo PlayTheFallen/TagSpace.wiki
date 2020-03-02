@@ -48,3 +48,52 @@ class Space {
 class Tag {
   public Tag() {}
 }
+```
+
+## Models
+
+### User
+
+```ts
+enum EUserFlag {
+	ADMIN,
+	BANNED
+}
+
+interface IUser {
+  id: Snowflake;
+  username: string;
+  discriminator: number;
+  is: Set<EUserFlag>
+  favorites: {
+	tag: ITag[];
+	space: ISpace[]; //?
+  };
+  spaces: ISpace[];
+}
+```
+
+### Space
+
+```ts
+interface ISpace {
+  author: IUser; // rename to owner?
+  contributors: IUser[] = [@author];
+  tags: ITag[] = [];
+  lastModified: Date as string
+  private: boolean = false;
+  limited: boolean = false;
+}
+```
+
+### Tag
+
+```ts
+interface ITag {
+  author: IUser // rename to owner?
+  content: string // possible to convert to string[] for pagniation?
+  lastModified: Date as string
+  uses: number = 0;
+  favorites: IUser[] = []; // ??
+}
+```
